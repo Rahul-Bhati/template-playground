@@ -19,7 +19,7 @@
     "@accordproject/concerto-core": "^3.11.1",
     "@accordproject/markdown-common": "^0.16.19",
     "@accordproject/markdown-template": "^0.16.19",
-    "@accordproject/markdown-transform": "^0.16.19",
+    "@accordproject/markdown-transform": "^0.16.25",
     "@accordproject/template-engine": "^2.3.5",
     "@ant-design/icons": "^5.3.7",
     "@monaco-editor/react": "^4.6.0",
